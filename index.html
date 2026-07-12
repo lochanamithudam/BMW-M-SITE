@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMW M | The Ultimate Driving Machine — Demo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== TOP STRIPE ===== -->
+  <div class="topstripe" aria-hidden="true"></div>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__logo" data-tab="home">BMW <span>M</span></a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#home" data-tab="home" class="active">Home</a>
+        <a href="#magazine" data-tab="magazine">Magazine</a>
+        <a href="#models" data-tab="models">Models</a>
+        <a href="#motorsport" data-tab="motorsport">M Motorsport</a>
+        <a href="#heritage" data-tab="heritage">Heritage</a>
+      </nav>
+      <a href="#inquire" data-tab="inquire" class="btn btn--primary btn--nav">Book a Test Drive</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+  <!-- =========================================================
+       HOME TAB
+  ========================================================== -->
+  <section class="tab-panel" id="tab-home" data-tab="home">
+
+    <div class="hero">
+      <img class="hero__img" src="https://commons.wikimedia.org/wiki/Special:FilePath/BMW_M5_F90_black_3.jpg" alt="Black BMW M5 Competition sedan, front three-quarter view">
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <p class="eyebrow">HOME // THE ULTIMATE DRIVING MACHINE</p>
+        <h1 class="hero__title">POWER<br>HAS AN<br>ADDRESS.</h1>
+        <p class="hero__sub">Ten M models. One home tab. Everything about BMW's high-performance lineup, in one place.</p>
+        <div class="hero__cta">
+          <a href="#models" data-tab="models" class="btn btn--primary">See All Models</a>
+          <a href="#inquire" data-tab="inquire" class="btn btn--ghost">Book a Test Drive</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <p class="eyebrow">HOME // FEATURED</p>
+      <h2>More New M Models.</h2>
+      <p class="section-sub">A quick look at what's new. Tap "Models" in the nav for the full lineup with specs.</p>
+    </div>
+    <div class="featured-strip" id="featuredStrip"><!-- injected --></div>
+
+    <div class="homestats">
+      <div class="homestats__stripe" aria-hidden="true"></div>
+      <div class="homestats__grid">
+        <div class="homestats__item">
+          <span class="homestats__num">10</span>
+          <span class="homestats__label">M &amp; M Performance models shown</span>
+        </div>
+        <div class="homestats__item">
+          <span class="homestats__num">617<small>HP</small></span>
+          <span class="homestats__label">Most powerful model — M5 Competition</span>
+        </div>
+        <div class="homestats__item">
+          <span class="homestats__num">1972</span>
+          <span class="homestats__label">The year BMW M was founded</span>
+        </div>
+        <div class="homestats__item">
+          <span class="homestats__num">3<small>e</small></span>
+          <span class="homestats__label">Fully electric or hybrid models</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="homelinks">
+      <a href="#magazine" data-tab="magazine" class="homelinks__card">
+        <span class="eyebrow">Magazine</span>
+        <h3>Stories from the world of M.</h3>
+        <p>Culture, heritage, how-to guides and more.</p>
+        <span class="homelinks__arrow">Read the Magazine →</span>
+      </a>
+      <a href="#motorsport" data-tab="motorsport" class="homelinks__card">
+        <span class="eyebrow">M Motorsport</span>
+        <h3>Where the road cars are born.</h3>
+        <p>Race cars, works drivers, and racing series.</p>
+        <span class="homelinks__arrow">Explore Motorsport →</span>
+      </a>
+      <a href="#heritage" data-tab="heritage" class="homelinks__card">
+        <span class="eyebrow">Heritage</span>
+        <h3>Five decades of M.</h3>
+        <p>From the E30 M3 to today's G80.</p>
+        <span class="homelinks__arrow">See the Timeline →</span>
+      </a>
+    </div>
+
+  </section>
+
+  <!-- =========================================================
+       MODELS TAB
+  ========================================================== -->
+  <section class="tab-panel" id="tab-models" data-tab="models" hidden>
+    <div class="section-head section-head--pad">
+      <p class="eyebrow">MODELS // AT A GLANCE</p>
+      <h2>All BMW M Series at a Glance.</h2>
+    </div>
+
+    <div class="filterbar" id="filterBar"><!-- injected --></div>
+
+    <div class="lineup__grid" id="lineupGrid"><!-- injected --></div>
+  </section>
+
+  <!-- =========================================================
+       MAGAZINE TAB
+  ========================================================== -->
+  <section class="tab-panel" id="tab-magazine" data-tab="magazine" hidden>
+    <div class="magazine-hero">
+      <h1>BMW M MAGAZINE.</h1>
+    </div>
+    <div class="topicbar">
+      <p class="eyebrow eyebrow--onblue">FILTER BY TOPIC.</p>
+      <div class="topicbar__row">
+        <span class="topic-chip active">Cars</span>
+        <span class="topic-chip">Culture</span>
+        <span class="topic-chip">Electrified</span>
+        <span class="topic-chip">Heritage</span>
+        <span class="topic-chip">How to</span>
+        <span class="topic-chip">Individual</span>
+        <span class="topic-chip">Innovation</span>
+        <span class="topic-chip">Motorsport</span>
+      </div>
+    </div>
+    <div class="articles__grid" id="articlesGrid"><!-- injected --></div>
+  </section>
+
+  <!-- =========================================================
+       M MOTORSPORT TAB
+  ========================================================== -->
+  <section class="tab-panel" id="tab-motorsport" data-tab="motorsport" hidden>
+    <div class="hero hero--short">
+      <img class="hero__img" src="https://commons.wikimedia.org/wiki/Special:FilePath/BMW_M2_Competition_(51083639537).jpg" alt="BMW M2 Competition coupé on track">
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <p class="eyebrow">M MOTORSPORT // OVERVIEW</p>
+        <h1 class="hero__title">RACING IS<br>WHERE WE START.</h1>
+        <p class="hero__sub">Every M road car carries something learned on track. Here's where that starts.</p>
+      </div>
+    </div>
+
+    <div class="motorsport__grid">
+      <div class="motorsport__item">
+        <span class="motorsport__num">01</span>
+        <h3>Race Cars</h3>
+        <p>From the M4 GT3 to the M Hybrid V8 — the machines built purely to win.</p>
+      </div>
+      <div class="motorsport__item">
+        <span class="motorsport__num">02</span>
+        <h3>Works Drivers</h3>
+        <p>The factory line-up racing BMW M colors across GT, touring car, and endurance series.</p>
+      </div>
+      <div class="motorsport__item">
+        <span class="motorsport__num">03</span>
+        <h3>Racing Series</h3>
+        <p>DTM, IMSA, WEC, and the Nürburgring 24 Hours — where M is on the grid.</p>
+      </div>
+      <div class="motorsport__item">
+        <span class="motorsport__num">04</span>
+        <h3>M Racing Academy</h3>
+        <p>Where the next generation of works drivers is trained and discovered.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       HERITAGE TAB
+  ========================================================== -->
+  <section class="tab-panel" id="tab-heritage" data-tab="heritage" hidden>
+    <div class="section-head section-head--pad">
+      <p class="eyebrow">HERITAGE // SINCE 1972</p>
+      <h2>Five Decades of M.</h2>
+    </div>
+
+    <div class="timeline" id="timeline"><!-- injected --></div>
+  </section>
+
+  <!-- =========================================================
+       INQUIRE TAB
+  ========================================================== -->
+  <section class="tab-panel" id="tab-inquire" data-tab="inquire" hidden>
+    <div class="inquire">
+      <div class="inquire__panel">
+        <div class="inquire__stripe" aria-hidden="true"></div>
+        <div class="inquire__copy">
+          <p class="eyebrow">BOOK A TEST DRIVE</p>
+          <h2>Get Behind the Wheel.</h2>
+          <p class="inquire__text">Tell us which model you want to feel, and where. This is a demo form — nothing is sent anywhere yet.</p>
+        </div>
+        <form class="inquire__form" id="inquireForm">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="Alex Rivera" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="alex@email.com" required>
+          </div>
+          <div class="field">
+            <label for="model">Model</label>
+            <select id="model" name="model"></select>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block">Request Test Drive</button>
+          <p class="inquire__status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <a href="#home" data-tab="home" class="nav__logo">BMW <span>M</span></a>
+      <p>Concept fan site built for learning purposes. Not affiliated with or endorsed by BMW AG. Car photos © their respective Wikimedia Commons photographers, used under CC BY-SA / CC BY licenses.</p>
+      <p class="footer__year">&copy; <span id="year"></span></p>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
